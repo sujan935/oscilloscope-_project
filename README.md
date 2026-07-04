@@ -1,4 +1,4 @@
-<img width="720" height="496" alt="image" src="https://github.com/user-attachments/assets/59ddc6ef-44b4-4630-a02e-9b7bfa911548" /># **OSCILLOSCOPE PROJECT REPORT** 
+># **OSCILLOSCOPE PROJECT REPORT** 
 ### **One-line idea:**
 
 An oscilloscope captures a voltage signal over time and displays it as a waveform on a screen.
